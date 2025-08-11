@@ -1,0 +1,14 @@
+/.bundle/
+/.yardoc
+/_yardoc/
+/coverage/
+/doc/
+/pkg/
+/spec/reports/
+/tmp/
+/examples/
+.idea
+/.idea/
+# Ignore RSpec's run status file
+.rspec_status
+
